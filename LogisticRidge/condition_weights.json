@@ -1,0 +1,12 @@
+{
+  "normal": 0.1,
+  "missing_0.05": 0.1,
+  "missing_0.1": 0.1,
+  "missing_0.2": 0.1,
+  "noise_0.05": 0.1,
+  "noise_0.1": 0.1,
+  "noise_0.2": 0.1,
+  "lab_unavailable": 0.1,
+  "chart_unavailable": 0.1,
+  "older_mix": 0.1
+}

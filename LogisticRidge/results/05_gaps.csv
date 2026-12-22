@@ -1,0 +1,4 @@
+attribute,groups,tpr,fpr,auc,mae,tolerance,tpr_pass,fpr_pass
+age_group,4,0.0,0.0,0.09715126978284871,24.782264624333422,0.1,True,True
+gender,2,0.0,0.0,0.014021543888351973,1.9922308654888283,0.1,True,True
+race,6,0.0,0.0,0.26515151515151514,41.81629654391541,0.1,True,True

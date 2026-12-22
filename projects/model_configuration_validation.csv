@@ -1,0 +1,8 @@
+model_family,classifier_probability_output,regression_output,calibration_fit,test_rows,smoke_test_seconds,status
+RandomForest,True,True,True,50,0.92,passed
+XGBoost,True,True,True,50,0.36,passed
+LogisticRidge,True,True,True,50,0.06,passed
+DecisionTree,True,True,True,50,0.06,passed
+SVM,True,True,True,50,0.07,passed
+MLP,True,True,True,50,0.5,passed
+LightGBM,True,True,True,50,0.18,passed

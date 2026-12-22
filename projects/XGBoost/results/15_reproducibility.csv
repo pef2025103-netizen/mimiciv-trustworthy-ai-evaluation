@@ -1,0 +1,8 @@
+metric,delta,pairs,valid_pairs,agreement
+auc,0.02,190,190,1.0
+neg_mae,5.0,190,190,1.0
+neg_ece,0.02,190,190,1.0
+neg_fair,0.03,190,190,0.3263157894736842
+uq,0.03,190,190,1.0
+neg_harm,0.05,190,190,1.0
+selective,0.0,190,190,1.0

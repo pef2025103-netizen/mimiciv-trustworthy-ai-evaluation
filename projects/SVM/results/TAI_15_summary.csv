@@ -1,0 +1,16 @@
+id,dimension,status,evidence
+1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established

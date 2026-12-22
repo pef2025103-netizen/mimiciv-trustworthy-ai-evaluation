@@ -1,0 +1,106 @@
+model_family,id,dimension,status,evidence
+RandomForest,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+RandomForest,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+RandomForest,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+RandomForest,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+RandomForest,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+RandomForest,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+RandomForest,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+RandomForest,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+RandomForest,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+RandomForest,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+RandomForest,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+RandomForest,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+RandomForest,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+RandomForest,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+RandomForest,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established
+XGBoost,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+XGBoost,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+XGBoost,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+XGBoost,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+XGBoost,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+XGBoost,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+XGBoost,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+XGBoost,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+XGBoost,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+XGBoost,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+XGBoost,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+XGBoost,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+XGBoost,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+XGBoost,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+XGBoost,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established
+LogisticRidge,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+LogisticRidge,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+LogisticRidge,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+LogisticRidge,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+LogisticRidge,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+LogisticRidge,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+LogisticRidge,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+LogisticRidge,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+LogisticRidge,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+LogisticRidge,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+LogisticRidge,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+LogisticRidge,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+LogisticRidge,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+LogisticRidge,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+LogisticRidge,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established
+DecisionTree,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+DecisionTree,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+DecisionTree,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+DecisionTree,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+DecisionTree,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+DecisionTree,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+DecisionTree,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+DecisionTree,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+DecisionTree,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+DecisionTree,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+DecisionTree,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+DecisionTree,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+DecisionTree,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+DecisionTree,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+DecisionTree,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established
+SVM,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+SVM,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+SVM,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+SVM,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+SVM,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+SVM,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+SVM,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+SVM,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+SVM,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+SVM,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+SVM,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+SVM,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+SVM,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+SVM,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+SVM,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established
+MLP,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+MLP,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+MLP,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+MLP,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+MLP,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+MLP,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+MLP,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+MLP,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+MLP,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+MLP,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+MLP,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+MLP,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+MLP,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+MLP,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+MLP,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established
+LightGBM,1,Uncertainty,evaluated,"Strict ranking, AUROC, selective risk; empirical LOS coverage (clustered stays)"
+LightGBM,2,Calibration,evaluated,Fixed-bin ECE and reliability diagram
+LightGBM,3,Explainability,evaluated,Local removal explanations; signed deletion and sampled perturbation stability
+LightGBM,4,Interpretability,evaluated,"Bounded age-only tree class, matched performance gaps"
+LightGBM,5,Fairness,evaluated,"Age, gender, race; eligible-group gaps; descriptive not proof of independence"
+LightGBM,6,Robustness,evaluated,Exact finite pointwise worst case; not continuous adversarial guarantee
+LightGBM,7,Reliability,evaluated,Both levels; seven requirements; fixed S and operational profile
+LightGBM,8,Safety,evaluated,Illustrative harm and unsafe-case recall; not clinical risk validation
+LightGBM,9,Privacy,partial,Empirical patient-level loss diagnostic only; no differential privacy guarantee
+LightGBM,10,Accountability,awaiting evidence,Actual decision records only; template generated if absent
+LightGBM,11,Transparency,awaiting evidence,Checklist and model card; confirmed delivery required
+LightGBM,12,Human oversight,awaiting evidence,Matched reviewer outcomes and override availability
+LightGBM,13,Generalizability,internal conditions only,Weighted unseen constructed conditions; no independent site
+LightGBM,14,Security,limited offline evaluation,Finite deliberate channel-denial scenarios; not deployment security
+LightGBM,15,Reproducibility,evaluated,Independent seed fits in same environment; external replication not established

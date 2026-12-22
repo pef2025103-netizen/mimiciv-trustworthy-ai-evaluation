@@ -1,0 +1,8 @@
+metric,threshold,reliability,lower,upper,target,passes,valid_runs
+auc,0.7,0.0,0.0,0.0,0.95,False,20
+neg_mae,-60.0,0.10000000000000002,0.10000000000000002,0.10000000000000002,0.95,False,20
+neg_ece,-0.1,1.0,1.0,1.0,0.95,True,20
+neg_fair,-0.1,1.0,1.0,1.0,0.95,True,20
+uq,0.6,0.0,0.0,0.0,0.95,False,20
+neg_harm,-0.5,0.0,0.0,0.0,0.95,False,20
+selective,1.0,1.0,1.0,1.0,0.95,True,20

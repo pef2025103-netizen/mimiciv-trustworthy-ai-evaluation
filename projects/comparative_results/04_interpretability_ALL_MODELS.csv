@@ -1,0 +1,15 @@
+model_family,output,complexity,budget,gap,within_budget
+RandomForest,classification,7,7,0.14930596985244404,True
+RandomForest,regression,7,7,2.2024151771145313,True
+XGBoost,classification,7,7,0.16000477270015523,True
+XGBoost,regression,7,7,2.0581834527673735,True
+LogisticRidge,classification,7,7,0.11313003903386909,True
+LogisticRidge,regression,7,7,0.5859582114225432,True
+DecisionTree,classification,7,7,0.029829375969454786,True
+DecisionTree,regression,7,7,-11.896567396767942,True
+SVM,classification,7,7,0.1316611837432743,True
+SVM,regression,7,7,10.999664084402482,True
+MLP,classification,7,7,0.11695388094385828,True
+MLP,regression,7,7,3.8519937743405634,True
+LightGBM,classification,7,7,0.15482866574621756,True
+LightGBM,regression,7,7,0.6027679778003758,True

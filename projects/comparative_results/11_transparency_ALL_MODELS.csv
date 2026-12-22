@@ -1,0 +1,8 @@
+model_family,n_required,n_confirmed,transparency
+RandomForest,8,0,
+XGBoost,8,0,
+LogisticRidge,8,0,
+DecisionTree,8,0,
+SVM,8,0,
+MLP,8,0,
+LightGBM,8,0,

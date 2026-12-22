@@ -1,0 +1,4 @@
+metric,minimum,threshold,passed
+auc,0.5360594542076466,0.7,False
+neg_mae,-63.3787045849198,-60.0,False
+neg_harm,-0.9485981308411215,-0.5,False

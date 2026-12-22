@@ -1,0 +1,75 @@
+{
+  "demo": false,
+  "python": "3.14.8 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:26:14) [GCC 14.3.0]",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "sklearn": "1.9.1",
+  "inputs": {
+    "hosp/patients.csv": {
+      "bytes": 9883807,
+      "mtime_ns": 1745746778000000000
+    },
+    "hosp/admissions.csv": {
+      "bytes": 70057139,
+      "mtime_ns": 1745746062000000000
+    },
+    "hosp/diagnoses_icd.csv": {
+      "bytes": 134631184,
+      "mtime_ns": 1745746072000000000
+    },
+    "hosp/labevents.csv": {
+      "bytes": 13398065609,
+      "mtime_ns": 1745746410000000000
+    },
+    "icu/icustays.csv": {
+      "bytes": 11462276,
+      "mtime_ns": 1745747552000000000
+    },
+    "icu/chartevents.csv": {
+      "bytes": 28448064087,
+      "mtime_ns": 1745747042000000000
+    }
+  },
+  "outputs": {
+    "condition_weights.json": "04d46c1639586848286b4d395715dff0d748a8aa8e44ba73056dbfa2061a77ad",
+    "config.json": "8bca47d5315d1c58e192ec0c4ec5905389458434ee6f15bf476060cf7cb8f898",
+    "evidence/model_card.md": "6e36dbfe75030b7c7b5c084c42ac3e7f2ece3cad30f2f088cba767b1a130705c",
+    "evidence/disclosure_reviews.csv": "d2c9f7a892eb534970ba85354999b11162bc6cac71ec1ffee38b0d4c8630cc63",
+    "evidence/decision_records.csv": "3250a3fdf6ead2051550b3f983ba78b03ae322d41ba43b4ecfc5aa2f38c87128",
+    "evidence/human_reviews.csv": "4f4bd51a746d3b0581ffd115b137e9d0013f7c014db3d5cc8c326d4ad6f3b7ca",
+    "results/13_generalizability.csv": "c5213c9435ff268374350c02317bfd36da938ca6d2c2e0f30ed3a7c9c15195a0",
+    "results/11_checklist.csv": "3a1b6786a0c32ebb28f2966c243d6369e5635b57e2060820ed313dec5313f09f",
+    "results/cohort_partitions.csv": "061b217f63ffebf4a450198b6edf8abd28840bdb2ab8441bfb3f370e57ac5820",
+    "results/05_gaps.csv": "46fc38f80904352a343ee642532e7a31dc13aa30a057a067ba784dcd159b2cc6",
+    "results/reference_metrics.csv": "0ec0345b2a5b38ac1869fb3cd3680d3a6eabb550f98f89f61895428ada38d03e",
+    "results/07_pipeline_reliability.csv": "7db2ddf1567130c344a4f67ff7096aa80abe4d8cffa58b07199cc9ba177bb7a1",
+    "results/14_security.csv": "74e0192531d3c97f37a1464ee21448e1f7d46d51dfa3155df1906dfae1871907",
+    "results/15_repeats.csv": "866601b9506af32f0aa9ad8cdece9206de802baa4cea9724348b0bd9b82b9a2e",
+    "results/02_bins_raw.csv": "6852deeae8c43faff02cf1bd286ff7948797ddd9eefcd1fa9be48f0ff93923a3",
+    "results/02_bins_calibrated.csv": "50d09dd1f859b03aa26184f7830c7f9b9a6853d3e85cfaa9920cd4f66debed9d",
+    "results/06_pointwise.csv": "13de3504e3b04b6ec74f7038b49b1b0c4341756024de0fa67b91fc23d2973e66",
+    "results/09_privacy.csv": "93cdbee655db48d612642757f9d5cd45ee3dd8673988235bcafc58c3a1e0f422",
+    "results/01_risk_coverage.csv": "8daf8e368af9a43fca2ec8736d23a09bb16471db3e9daee857502578787437cf",
+    "results/07_model_reliability.csv": "1b6d12281297a2b6a0f7d4ddc9d2be425c00c33e6d32bb9004f1a84faf310614",
+    "results/03_faith.csv": "055e6812339b1b4596a30d20ae998c3246d3c224a8b44e3fbd8873cf7b6850a1",
+    "results/01_uncertainty.csv": "6203aea77fb6441e962ca63c74ffe834f7907d998e4bf7864a59b96f3911d401",
+    "results/prediction_test.csv": "556ac477255cb6a3c12102f331672a913e43e75eea3824b191f0cd1bf8977382",
+    "results/12_oversight.csv": "60228bb8c77919125fa004be64e81722f002ed8471c6f8fc3437ef58f5dbcbb9",
+    "results/TAI_15_summary.csv": "d94d13457905b5361d7fd80d77e08ed34383a4064b095bcc14c9e8717ec148eb",
+    "results/06_condition_metrics.csv": "a58914440d673739271cd7828a4bcd68c650fbe7f24367c4bce2265cbe720609",
+    "results/11_transparency.csv": "d2df2de9018419fd9f7dad0ce28dada4d2d794df72e26d02252e2a158f9c26f5",
+    "results/03_local_explanations.csv": "2dfdb338f8b0f8dde2d2482fc9f0e8d5385f143e734b4b4515f700a92212c506",
+    "results/03_stability.csv": "222859f2acee4f4393ba46d69a0b939ce9eee07c610d24c3c1f20ba7351225ad",
+    "results/04_interpretability.csv": "cadf5450b9ffcfb3a71d7ea3d9b7a983b740e2d8defcbfdbe29791e0078734ed",
+    "results/15_reproducibility.csv": "00aade6fb36c6a6d2c37905ebb7dcd84d76cd6e14e7963ec4eb63cfbc2170e8f",
+    "results/05_groups.csv": "75b0e816ec81314afa6facd598694de222ddc8dd4ecb6ad0b845202cdfb8d07b",
+    "results/02_calibration.csv": "978022802adf56e4bbce2d34930f20e1edd9672afa5f35a6eab208a1cb12ddf9",
+    "results/08_safety.csv": "2df1c8602c1ca78be7304098b5e8689583edfb589085b1f4f2775074720e1fe2",
+    "results/09_membership_scores.csv": "e9b2df089260903314311ddee96f2c6af758410dffc302e82e2913547afbb548",
+    "results/07_metric_matrix.csv": "93934695fb7f8bf5ec3cdcdecb34cf191d83d2aeb6d9ff9702053068066c9e83",
+    "results/10_accountability.csv": "f278cc03c5b73bd8f2ffd9a2819b5641a93b176ffec87853f2931c271e063ce0",
+    "results/prediction_D0.csv": "d598523c806d8a947984f3c8b18f21e25e185efd00045e99f254ec6a8664f0e5",
+    "results/14_integrity.csv": "eefcbadb048ecd32f7ec0cbec726eaf48e6b038f0bd54f127cfd92326d9bd52b",
+    "results/14_threat_metrics.csv": "68f85b389e8038a0be0a64d538c21081ebce69ba04197e1a1aba96212f7fadac",
+    "models/reference.joblib": "34c1faecd5be2c781cd5201ee8ee78604623ad9eef15a405a8d51b1a676166e1"
+  }
+}
